@@ -169,7 +169,7 @@ This mirrors PaperOrchestra's parallel execution of Plot Generation (Step 2) and
 ## Pipeline State Machine
 
 1. **Stage 1 RESEARCH** -> user confirmation -> Stage 2
-2. **Stage 2 WRITE** -> user confirmation -> Stage 2.5
+2. **Stage 2 WRITE** -> user confirmation (offer the optional humanizing pass, below) -> Stage 2.5
 3. **Stage 2.5 INTEGRITY** -> PASS -> Stage 3 (on FAIL, follow `references/pipeline_state_machine.md` § Integrity Check FAIL Loop)
 4. **Stage 3 REVIEW** -> Accept -> Stage 4.5 / Minor|Major -> Stage 4 / Reject -> Stage 2 or end
 5. **Stage 4 REVISE** -> user confirmation -> Stage 3'
@@ -403,6 +403,12 @@ reset-to-simple-path; these hide future surfaces without deleting the ledger.
 The summary is advisory state memory and never changes an integrity verdict or
 checkpoint requirement. Full protocol and crash semantics:
 `docs/design/2026-08-17-743-inquiry-branch-ledger-design.md`.
+
+---
+
+## Optional Humanizing Pass (midi-research)
+
+At the checkpoint after Stage 2, or before Stage 2.5 when the user enters with a finished draft, offer to rewrite stiff or formulaic prose in the author's voice. Run it only when the user says yes: dispatch `academic-paper`'s `draft_writer_agent` with `shared/references/humanizer_protocol.md`, the draft, and the Style Profile when one exists. Numbers, citations, quotations, and claim strength stay as they are. The user picks the version that goes to Stage 2.5, which checks it in full. Record the pass as AI language editing for the disclosure and Stage 6. Never run it after Stage 2.5. It improves the prose and does not target AI detectors.
 
 ---
 

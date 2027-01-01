@@ -54,6 +54,16 @@ You: "status"
 "Audit my rebuttal draft against the reviews"         → rebuttal-audit mode
 ```
 
+#### Standalone commands
+
+```
+/ars-verify-citation <DOI, citation, list, or file>   → is each work real, correct, and not retracted?
+/ars-verify-citation --support <claim + citation>     → also checks whether the source backs the claim
+/ars-humanize <text or file>                          → rewrites stiff prose in your voice, keeps facts and citations
+```
+
+The full pipeline also offers the humanizing pass after the first draft, before the first integrity check.
+
 #### Academic Paper Reviewer (6 modes)
 
 ```

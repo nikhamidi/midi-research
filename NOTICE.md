@@ -42,6 +42,10 @@ affiliated with or endorsed by the original author. It starts from upstream v3.2
 - Install instructions, plugin links, and the plugin update check point to this repository.
 - The original author's sponsor links were removed.
 - Six maintainer workflows no longer run automatically.
+- Added `/ars-verify-citation`, which checks whether citations exist, have the right details, and
+  are not retracted.
+- Added `/ars-humanize` and an optional humanizing pass in `academic-pipeline`, between Stage 2
+  and Stage 2.5.
+- One install command in `sr-screener/references/orchestration.md` points to this repository.
 
-The skills themselves are unchanged, apart from one install command in
-`sr-screener/references/orchestration.md`.
+The other skills are unchanged.

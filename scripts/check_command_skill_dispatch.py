@@ -18,7 +18,11 @@ TARGETS = {
         "abstract", "lit-review", "format-convert", "citation-check", "disclosure",
     )},
 }
-UTILITY_COMMANDS = {"ars-mark-read", "ars-unmark-read", "ars-cache-invalidate"}
+UTILITY_COMMANDS = {
+    "ars-mark-read", "ars-unmark-read", "ars-cache-invalidate",
+    # midi-research: these follow a shared protocol file, not a skill mode.
+    "ars-verify-citation", "ars-humanize",
+}
 ROOT = "${CLAUDE_PLUGIN_ROOT}/"
 REFERENCES = re.compile(
     r"(?:\$\{CLAUDE_PLUGIN_ROOT\}/)?"

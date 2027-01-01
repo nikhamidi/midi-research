@@ -70,8 +70,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 # reviewed against the #528 resolutions.
 # ---------------------------------------------------------------------------
 CONTENT_LOCKS = {
-    "academic-pipeline/SKILL.md": "950495cd9d211b04165e6b9ba19b8f9e8e4d1ad67a0d8b3fbd7e483d7083507b",
-    "academic-pipeline/agents/pipeline_orchestrator_agent.md": "9046e3a912a33a42280f6fe67beb6b527a3134918fccbcb6fbe805beeb18bdda",
+    "academic-pipeline/SKILL.md": "32150fbf7fe3a7c0b5ff24bf80eb2011b47bd61a90e3e2d49b4dad59c03d0334",
+    "academic-pipeline/agents/pipeline_orchestrator_agent.md": "cff76151cf8f1b0fa79e0c1870d24fda2bd2ff293bc3dd908f7e8985c07fa445",
     "academic-pipeline/agents/state_tracker_agent.md": "b42ab34ca6872c4196039275e4daf46790d268d875ebd2b0b011b14e28ac22d2",
     "academic-pipeline/references/pipeline_state_machine.md": "6ec132d82fcda7be973bc585c97c79f0d966e91337cccf45de338298c76952c5",
     "academic-pipeline/references/process_summary_protocol.md": "b85d74e129c851ca5e0a1fd8bcaf047f0dbfe589956a16823f09281d1fbb6fe4",
