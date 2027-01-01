@@ -10,10 +10,9 @@ name: Release Cooldown
 # Override: include the literal token [skip-cooldown] in the commit message
 # the new tag points to, with a justification on the next line.
 
+# midi-research: automatic triggers removed; upstream maintainer process only.
 on:
-  push:
-    tags:
-      - 'v*'
+  workflow_dispatch:
 
 concurrency:
   group: release-cooldown-${{ github.ref }}-${{ github.event_name }}

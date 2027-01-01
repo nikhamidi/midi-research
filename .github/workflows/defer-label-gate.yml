@@ -12,10 +12,9 @@ name: Defer Label Gate
 #
 # Override: include [skip-defer-check] in the tagged commit message.
 
+# midi-research: automatic triggers removed; upstream maintainer process only.
 on:
-  push:
-    tags:
-      - 'v*'
+  workflow_dispatch:
 
 permissions:
   contents: read

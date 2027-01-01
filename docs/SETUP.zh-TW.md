@@ -301,8 +301,8 @@ Claude 會在 `<install-root>/<skill-name>/SKILL.md` 尋找 skills。這個 repo
 如果你用的是 Claude Code CLI、VS Code extension 或 JetBrains extension，可以用以下兩行指令安裝 ARS：
 
 ```text
-/plugin marketplace add Imbad0202/academic-research-skills
-/plugin install academic-research-skills
+/plugin marketplace add nikhamidi/midi-research
+/plugin install academic-research-skills@midi-research
 ```
 
 五個 skill（`deep-research`、`academic-paper`、`academic-paper-reviewer`、`academic-pipeline`、`sr-screener`）依 `.claude-plugin/plugin.json` 宣告的 skill 路徑載入。repo 不放 `skills/` symlink 目錄：從 claude.ai 帳號市集同步的 plugin 副本不帶 symlink，而 Claude Code 若兩者都找到，每個 skill 會載入兩次（#1035）。
@@ -319,7 +319,7 @@ Claude 會在 `<install-root>/<skill-name>/SKILL.md` 尋找 skills。這個 repo
 
 1. 開啟 **Customize → Plugins**。
 2. 選 **Add → Add marketplace → Add from a repository**。
-3. 輸入 `Imbad0202/academic-research-skills`。
+3. 輸入 `nikhamidi/midi-research`。
 4. 從新加入的市集安裝 `academic-research-skills`。
 
 能用到哪些功能，取決於在哪裡使用。Anthropic 的說明寫到：skill 與指令在一般對話、Cowork 與 Claude Code 都能用；hook 與子代理只在 Cowork 與 Claude Code 執行，一般對話不執行。我們在 2026-11-02 用 Claude Desktop（macOS）實測，#1037 前後各一次：
@@ -349,7 +349,7 @@ Claude Code 以同一個帳號登入時，帳號市集也會把 plugin 同步到
 先將 repo clone 到穩定的本機路徑，再把每個 skill 資料夾複製到專案的 `.claude/skills/` 目錄：
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git ~/academic-research-skills
+git clone https://github.com/nikhamidi/midi-research.git ~/academic-research-skills
 
 cd /path/to/your/project
 mkdir -p .claude/skills
@@ -377,7 +377,7 @@ cp -R ~/academic-research-skills/sr-screener .claude/skills/sr-screener
 > **全域 Claude Code 安裝：** 若希望所有 Claude Code 專案都能使用這些 skills，請改安裝五個資料夾到 `~/.claude/skills/`：
 >
 > ```bash
-> git clone https://github.com/Imbad0202/academic-research-skills.git ~/academic-research-skills
+> git clone https://github.com/nikhamidi/midi-research.git ~/academic-research-skills
 >
 > mkdir -p ~/.claude/skills
 > cp -R ~/academic-research-skills/deep-research ~/.claude/skills/deep-research
@@ -392,7 +392,7 @@ cp -R ~/academic-research-skills/sr-screener .claude/skills/sr-screener
 當你想直接在 ARS repository 內工作時，請用此方式。
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git
+git clone https://github.com/nikhamidi/midi-research.git academic-research-skills
 cd academic-research-skills
 claude
 ```
@@ -400,7 +400,7 @@ claude
 <details>
 <summary><strong>沒有安裝 Git？</strong>改下載 ZIP</summary>
 
-1. 前往 <https://github.com/Imbad0202/academic-research-skills>
+1. 前往 <https://github.com/nikhamidi/midi-research>
 2. 點擊綠色 **Code** 按鈕 → **Download ZIP**
 3. 解壓縮 ZIP 到你想要的位置
 4. 方法一：將解壓後的五個 skill 資料夾（`deep-research`、`academic-paper`、`academic-paper-reviewer`、`academic-pipeline`、`sr-screener`）複製到你專案內的 `.claude/skills/`
@@ -439,7 +439,7 @@ clone repo 後，把五個 skill 資料夾各自打包成 zip。Anthropic 的 [C
 Anthropic 提供一個名為 `deep-research` 的 skill。2026-11-02 在 Claude Desktop 上，Skills 清單裡已經有它，同名的上傳被拒絕（"This skill name is already in use"）。所以下面的指令把 `deep-research` 複製成 `ars-deep-research` 再打包，並把 `name` 欄位改成相同的名稱。clone 下來的 repo 本身不會改動。
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git
+git clone https://github.com/nikhamidi/midi-research.git academic-research-skills
 cd academic-research-skills
 
 for s in academic-paper academic-paper-reviewer academic-pipeline sr-screener; do
@@ -498,7 +498,7 @@ claude.ai Projects 會把內容當成靜態知識提供給 Claude 檢索與引�
 
 1. 登入 [claude.ai](https://claude.ai)。
 2. 建立新 Project：**Projects** → **Create Project**。
-3. 從 GitHub 匯入：在 Project 中，點擊 **Files** → **+** → **GitHub** → 選擇 `Imbad0202/academic-research-skills`。
+3. 從 GitHub 匯入：在 Project 中，點擊 **Files** → **+** → **GitHub** → 選擇 `nikhamidi/midi-research`。
 4. 選取以下資料夾與檔案。
 
    | 選取 | 目錄 / 檔案 | 原因 |

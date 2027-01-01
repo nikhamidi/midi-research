@@ -9,8 +9,8 @@
 
 ## 1. Setup and the reviewer subagent
 
-- **Plugin install** (skill + subagent): `/plugin marketplace add Imbad0202/academic-research-skills`,
-  then `/plugin install academic-research-skills`. The reviewer subagent ships in the plugin's
+- **Plugin install** (skill + subagent): `/plugin marketplace add nikhamidi/midi-research`,
+  then `/plugin install academic-research-skills@midi-research`. The reviewer subagent ships in the plugin's
   `agents/` folder and is listed with the plugin prefix:
   `academic-research-skills:screening-reviewer-agent`.
 - **Skills-copy install** (the `sr-screener` folder symlinked or copied into `~/.claude/skills/`):

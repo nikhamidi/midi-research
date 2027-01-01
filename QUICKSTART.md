@@ -22,8 +22,8 @@ claude
 Type these two commands inside Claude Code:
 
 ```text
-/plugin marketplace add Imbad0202/academic-research-skills
-/plugin install academic-research-skills
+/plugin marketplace add nikhamidi/midi-research
+/plugin install academic-research-skills@midi-research
 ```
 
 [The setup guide](docs/SETUP.md) covers the other ways to install (copied skill folders, claude.ai, Cowork) and the optional tools for Word and PDF output.

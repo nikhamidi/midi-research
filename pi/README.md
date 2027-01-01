@@ -35,7 +35,7 @@ pi -e git:github.com/Imbad0202/academic-research-skills
 To try a local checkout instead, clone the repository first:
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git
+git clone https://github.com/nikhamidi/midi-research.git academic-research-skills
 cd academic-research-skills
 pi -e ./pi
 ```

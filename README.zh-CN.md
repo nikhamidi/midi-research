@@ -3,7 +3,8 @@
 [![Version](https://img.shields.io/badge/version-v3.24.7-blue)](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20696614-blue)](https://doi.org/10.5281/zenodo.20696614)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Sponsor](https://img.shields.io/badge/sponsor-Buy%20Me%20a%20Coffee-orange?logo=buy-me-a-coffee)](https://buymeacoffee.com/crucify020v)
+
+> **midi-research** is a modified copy of [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) by Cheng-I Wu, licensed under [CC BY-NC 4.0](LICENSE). Maintained by [nikhamidi](https://github.com/nikhamidi), and not affiliated with or endorsed by the original author. [What changed](NOTICE.md#changes-in-this-copy).
 
 [English](README.md) | [繁體中文版](README.zh-TW.md) | [日本語版](README.ja-JP.md) | [한국어](README.ko-KR.md) | [Español](README.es-ES.md) | [Português](README.pt-BR.md) | [Bahasa Indonesia](README.id-ID.md)
 
@@ -23,8 +24,8 @@ ARS 不会帮您掩盖使用 AI 的事实。它可以根据您提供的范文学
 打开 Claude Code（CLI、VS Code 或 JetBrains），输入以下两条命令：
 
 ```text
-/plugin marketplace add Imbad0202/academic-research-skills
-/plugin install academic-research-skills
+/plugin marketplace add nikhamidi/midi-research
+/plugin install academic-research-skills@midi-research
 ```
 
 接着运行 `/ars-plan`，并描述您正在撰写的论文。ARS 会开启引导式对话，协助您规划各章节结构。

@@ -15,10 +15,9 @@ name: PR Closes-Issue Check
 #
 # Override: include [skip-closes-check] in PR body with justification.
 
+# midi-research: automatic triggers removed; upstream maintainer process only.
 on:
-  pull_request:
-    types: [opened, edited, synchronize, reopened, ready_for_review]
-    branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: pr-closes-issue-${{ github.event.pull_request.number }}-${{ github.event_name }}

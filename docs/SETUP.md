@@ -305,8 +305,8 @@ check the per-channel map: [CONTROL_AVAILABILITY.md](CONTROL_AVAILABILITY.md).
 If you use Claude Code CLI, VS Code extension, or JetBrains extension, install ARS as a plugin:
 
 ```text
-/plugin marketplace add Imbad0202/academic-research-skills
-/plugin install academic-research-skills
+/plugin marketplace add nikhamidi/midi-research
+/plugin install academic-research-skills@midi-research
 ```
 
 The five skills (`deep-research`, `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `sr-screener`) load from the skill paths declared in `.claude-plugin/plugin.json`. The repository has no `skills/` symlink directory: a plugin copy synced from a claude.ai account marketplace drops symlinks, and Claude Code would load every skill twice if it found both (#1035).
@@ -323,7 +323,7 @@ On a paid plan (Pro, Max, Ultra, Team, Enterprise), you can add the same plugin 
 
 1. Open **Customize → Plugins**.
 2. Select **Add → Add marketplace → Add from a repository**.
-3. Enter `Imbad0202/academic-research-skills`.
+3. Enter `nikhamidi/midi-research`.
 4. Install `academic-research-skills` from the new marketplace.
 
 What runs depends on where you use it. Anthropic's article says skills and commands work in chat, in Cowork and in Claude Code, and that hooks and sub-agents run in Cowork and Claude Code but not in chat. We checked on Claude Desktop (macOS) on 2026-11-02, once before #1037 and once after it:
@@ -353,7 +353,7 @@ Use this when you want ARS available inside an existing Claude Code project.
 Clone the repo to a stable local path, then copy each skill folder into your project's `.claude/skills/` directory:
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git ~/academic-research-skills
+git clone https://github.com/nikhamidi/midi-research.git ~/academic-research-skills
 
 cd /path/to/your/project
 mkdir -p .claude/skills
@@ -381,7 +381,7 @@ Then copy the `.claude/CLAUDE.md` content into your project's `.claude/CLAUDE.md
 > **Global Claude Code installation:** To make these skills available across your Claude Code projects, install the five folders to `~/.claude/skills/` instead:
 >
 > ```bash
-> git clone https://github.com/Imbad0202/academic-research-skills.git ~/academic-research-skills
+> git clone https://github.com/nikhamidi/midi-research.git ~/academic-research-skills
 >
 > mkdir -p ~/.claude/skills
 > cp -R ~/academic-research-skills/deep-research ~/.claude/skills/deep-research
@@ -396,7 +396,7 @@ Then copy the `.claude/CLAUDE.md` content into your project's `.claude/CLAUDE.md
 Use this when you want to work directly inside the ARS repository.
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git
+git clone https://github.com/nikhamidi/midi-research.git academic-research-skills
 cd academic-research-skills
 claude
 ```
@@ -404,7 +404,7 @@ claude
 <details>
 <summary><strong>No Git?</strong> Download as ZIP instead</summary>
 
-1. Go to <https://github.com/Imbad0202/academic-research-skills>
+1. Go to <https://github.com/nikhamidi/midi-research>
 2. Click the green **Code** button → **Download ZIP**
 3. Extract the ZIP to your desired location
 4. For Method 1: copy the five extracted skill folders (`deep-research`, `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `sr-screener`) into `.claude/skills/` inside your project
@@ -443,7 +443,7 @@ Clone the repo, then zip each of the five skill folders on its own. Anthropic's 
 Anthropic provides a skill named `deep-research`. On Claude Desktop on 2026-11-02 it was already in the Skills list, and an upload with the same name was refused ("This skill name is already in use"). The commands below therefore zip a copy of `deep-research` named `ars-deep-research`, with its `name` field changed to match. The clone itself does not change.
 
 ```bash
-git clone https://github.com/Imbad0202/academic-research-skills.git
+git clone https://github.com/nikhamidi/midi-research.git academic-research-skills
 cd academic-research-skills
 
 for s in academic-paper academic-paper-reviewer academic-pipeline sr-screener; do
@@ -502,7 +502,7 @@ Use this when you want claude.ai to have access to the repo content — includin
 
 1. Sign in to [claude.ai](https://claude.ai).
 2. Create a new Project: **Projects** → **Create Project**.
-3. Import from GitHub: in the Project, click **Files** → **+** → **GitHub** → select `Imbad0202/academic-research-skills`.
+3. Import from GitHub: in the Project, click **Files** → **+** → **GitHub** → select `nikhamidi/midi-research`.
 4. Select the folders/files below.
 
    | Select | Directory / file | Why |

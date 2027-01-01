@@ -24,3 +24,24 @@ end-of-life posture are stated in [GOVERNANCE.md](GOVERNANCE.md).
 ## License
 
 See LICENSE file for terms.
+
+## Changes in this copy
+
+midi-research (https://github.com/nikhamidi/midi-research) is a modified copy of:
+
+```text
+Based on Academic Research Skills by Cheng-I Wu
+https://github.com/Imbad0202/academic-research-skills
+```
+
+The statements above this section are the original author's. This copy is not
+affiliated with or endorsed by the original author. It starts from upstream v3.24.7
+(commit bc1c115) and stays under CC BY-NC 4.0. Changes made on 2027-01-01:
+
+- README: new title and introduction, and a credit line in every language version.
+- Install instructions, plugin links, and the plugin update check point to this repository.
+- The original author's sponsor links were removed.
+- Six maintainer workflows no longer run automatically.
+
+The skills themselves are unchanged, apart from one install command in
+`sr-screener/references/orchestration.md`.
